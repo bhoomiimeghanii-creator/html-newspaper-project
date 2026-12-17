@@ -1,2 +1,2 @@
 # html-newspaper-project
-A Newspaper Layout Built With HTML
+A Newspaper Layout Crafted With Pure HTML - My First Step Into MERN Stack Development.
